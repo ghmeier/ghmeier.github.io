@@ -11,6 +11,16 @@
     --rule: rgba(219, 216, 197, .4);
 }
 
+body {
+    --panel-width: 50vw;
+    --text-width: 42rem;
+}
+
+.post-page {
+    --panel-width: 60vw;
+    --text-width: 48rem;
+}
+
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -48,7 +58,7 @@ hr {
 
 .nav {
     display: flex;
-    max-width: 42rem;
+    max-width: var(--text-width);
     border-bottom: 1px solid var(--rule);
 }
 
@@ -72,7 +82,7 @@ hr {
 }
 
 .content {
-    max-width: 42rem;
+    max-width: var(--text-width);
     padding-top: 2rem;
     overflow-wrap: break-word;
 }
@@ -294,7 +304,7 @@ h2 {
     }
 
     .content-container {
-        width: 50vw;
+        width: var(--panel-width);
     }
 
     .nav a {
@@ -309,7 +319,7 @@ h2 {
     .stripe {
         position: absolute;
         top: 0;
-        left: var(--offset, 0);
+        left: calc(var(--panel-width) - 50vw + var(--offset, 0vw));
         width: 70vw;
         height: 100vh;
         clip-path: polygon(0 0, 50vw 0, 100% 100%, 0 100%);
