@@ -1,0 +1,14 @@
+title: Garret Meier
+description: Garret Meier is a Staff Engineer at Pavilion.
+url: https://garretmeier.com
+permalink: /blog/:title/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
