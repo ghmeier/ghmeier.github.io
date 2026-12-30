@@ -12,16 +12,6 @@ The post appears at `/blog/some-title/` and at the top of the list on the home p
 
 ## Previewing locally
 
-macOS ships a Ruby that is too old, so install a current one and the site's gems once:
-
-```sh
-brew install ruby
-export PATH="$(brew --prefix ruby)/bin:$PATH"
-bundle install
-```
-
-Then run this and open http://localhost:4000. It needs the same `PATH`, so add the `export` line to `~/.zshrc` to keep it.
-
 ```sh
 bundle exec jekyll serve --drafts
 ```
