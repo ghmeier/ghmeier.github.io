@@ -8,7 +8,7 @@
     <link href="{{ '/stylesheet.css' | relative_url }}" rel="stylesheet">
     <link href="{{ '/img/gm-icon.ico' | relative_url }}" rel="icon">
 </head>
-<body>
+<body{% if page.layout == "post" %} class="post-page"{% endif %}>
     <div class="stripes" aria-hidden="true">
         <div class="stripe stripe-violet"></div>
         <div class="stripe stripe-indigo"></div>
