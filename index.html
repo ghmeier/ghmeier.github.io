@@ -1,51 +1,25 @@
-<!DOCTYPE HTML>
-<html>
-<head>
-    <title>Garret Meier</title>
-    <link href="./stylesheet.css" rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.1/css/font-awesome.min.css">
-    <link href="./img/gm-icon.ico" rel="icon" type="img/icon">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
-<body>
-    <div class="container-inner">
-        <div class="triangle l-oran"></div>
-        <div class="triangle d-oran"></div>
-        <div class="triangle l-pink"></div>
-        <div class="triangle d-purp"></div>
-        <div class="triangle m-purp"></div>
-        <div class="triangle l-purp"></div>
-        <div class="triangle d-blue"></div>
-    </div>
-    <div class = "content-container">
-        <div class="header">
-            <div class="nav">
-                <a class="sub-text r-border" href="https://github.com/ghmeier" target="_blank" rel="noopener noreferrer">github</a>
-                <a class="sub-text r-border" href="https://www.linkedin.com/in/ghmeier/" target="_blank" rel="noopener noreferrer">linkedin</a>
-            </div>
-            <hr style="margin-left:10px;margin-right:10px;">
-        </div>
-        <div class="content">
-            <h1 class="title">Hey, I'm Garret!</h1>
-            <p>I'm a Staff Engineer streamlining state-and-local procurement at <a href="https://www.withpavilion.com" target="_blank" rel="noopener noreferrer">Pavilion</a>.</p>
-            <p>Previously at <a href="https://www.culturebiosciences.com/">Culture Biosciences</a> and <a href="https://www.mixmax.com" target="_blank" rel="noopener noreferrer">Mixmax</a>.</p>
-            <hr>
-            <h2 class="title" id="writing">Posts</h2>
-            <ul class="link-list">
-                <li><a href="https://www.withpavilion.com/about/resources/automating-ecs-scheduled-task-updates-with-github-actions" target="_blank" rel="noopener noreferrer">Automating ECS Scheduled Task Updates with GitHub Actions</a></li>
-                <li><a href="https://www.withpavilion.com/about/resources/how-we-moved-off-of-openai" target="_blank" rel="noopener noreferrer">How we moved off of OpenAI for semantic search in only 2 weeks</a></li>
-                <li><a href="https://engineering.mixmax.com/blog/practical-metrics-two" target="_blank" rel="noopener noreferrer">Practical Metrics with Graphite and Terraform (Part 2)</a></li>
-                <li><a href="https://engineering.mixmax.com/blog/practical-metrics-one" target="_blank" rel="noopener noreferrer">Practical Metrics with Graphite and Terraform (Part 1)</a></li>
-                <li><a href="https://engineering.mixmax.com/blog/flow-vs-typescript" target="_blank" rel="noopener noreferrer">Choosing (and using) Javascript static typing</a></li>
-                <li><a href="https://engineering.mixmax.com/blog/writing-regression-tests" target="_blank" rel="noopener noreferrer">Writing regression tests is (not) hard</a></li>
-                <li><a href="https://mixmax.com/blog/sf-nodejs-meetup" target="_blank" rel="noopener noreferrer">Promise Patterns in Node</a></li>
-            </ul>
-            <hr>
-            <h2 class="title" id="writing">Publications</h2>
-            <ul class="link-list">
-                <li><a href="https://dr.lib.iastate.edu/entities/publication/351273d4-7040-446a-9023-03aabfe91105" target="_blank" rel="noopener noreferrer">Galileo's Reconciliation of Mathematics and the Investigation of Nature</a></li>
-            </ul>
-        </div>
-    </div>
-</body>
-</html>
+---
+layout: default
+---
+<h1>Hey, I'm Garret!</h1>
+<p>I'm a Staff Engineer streamlining state-and-local procurement at <a href="https://www.withpavilion.com" target="_blank" rel="noopener noreferrer">Pavilion</a>.</p>
+<p>Previously at <a href="https://www.culturebiosciences.com/" target="_blank" rel="noopener noreferrer">Culture Biosciences</a> and <a href="https://www.mixmax.com" target="_blank" rel="noopener noreferrer">Mixmax</a>.</p>
+<hr>
+<h2 id="writing">Posts</h2>
+<ul class="link-list">
+    {% for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+    {% endfor %}
+    <li><a href="https://www.withpavilion.com/about/resources/automating-ecs-scheduled-task-updates-with-github-actions" target="_blank" rel="noopener noreferrer">Automating ECS Scheduled Task Updates with GitHub Actions</a></li>
+    <li><a href="https://www.withpavilion.com/about/resources/how-we-moved-off-of-openai" target="_blank" rel="noopener noreferrer">How we moved off of OpenAI for semantic search in only 2 weeks</a></li>
+    <li><a href="https://engineering.mixmax.com/blog/practical-metrics-two" target="_blank" rel="noopener noreferrer">Practical Metrics with Graphite and Terraform (Part 2)</a></li>
+    <li><a href="https://engineering.mixmax.com/blog/practical-metrics-one" target="_blank" rel="noopener noreferrer">Practical Metrics with Graphite and Terraform (Part 1)</a></li>
+    <li><a href="https://engineering.mixmax.com/blog/flow-vs-typescript" target="_blank" rel="noopener noreferrer">Choosing (and using) Javascript static typing</a></li>
+    <li><a href="https://engineering.mixmax.com/blog/writing-regression-tests" target="_blank" rel="noopener noreferrer">Writing regression tests is (not) hard</a></li>
+    <li><a href="https://mixmax.com/blog/sf-nodejs-meetup" target="_blank" rel="noopener noreferrer">Promise Patterns in Node</a></li>
+</ul>
+<hr>
+<h2 id="publications">Publications</h2>
+<ul class="link-list">
+    <li><a href="https://dr.lib.iastate.edu/entities/publication/351273d4-7040-446a-9023-03aabfe91105" target="_blank" rel="noopener noreferrer">Galileo's Reconciliation of Mathematics and the Investigation of Nature</a></li>
+</ul>
